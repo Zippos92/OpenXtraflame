@@ -34,6 +34,7 @@ idf_component_register(
         "cloud_bridge.c"
         "cloud_rest.c"
         "micronova.c"
+        "stove_map.c"
         "web_ui.c"
         "leds.c"
         "ota.c"
@@ -48,6 +49,7 @@ idf_component_register(
         "web/index.html"
         "web/style.css"
         "web/script.js"
+        "web/i18n.js"
         "certs/extraflame_ca.pem"
     REQUIRES
         nvs_flash
