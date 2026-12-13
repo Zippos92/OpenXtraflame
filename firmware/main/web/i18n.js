@@ -222,7 +222,7 @@ const D = {
 'Température chambre': ['Temperatura camera', 'Chamber temperature'],
 'Température chambre (sonde K)': ['Temperatura camera (sonda K)', 'Chamber temperature (K probe)'],
 'Température carte': ['Temperatura scheda', 'Board temperature'],
-'Position brasero (à confirmer)': ['Posizione braciere (da confermare)', 'Brazier position (to be confirmed)'],
+'Position brasero': ['Posizione braciere', 'Brazier position'],
 'fermé': ['chiuso', 'closed'],
 'Température chambre ×4 (hypothèse)': ['Temperatura camera ×4 (ipotesi)', 'Chamber temperature ×4 (hypothesis)'],
 'Extracteur de fumées, vitesse': ['Estrattore fumi, velocità', 'Exhaust fan, speed'],
