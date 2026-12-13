@@ -282,7 +282,7 @@ const D = {
 'PWM : blocage': ['PWM: blocco', 'PWM: lock-out'],
 'PWM : débit': ['PWM: flusso', 'PWM: flow'],
 'Trappe / porte ouverte': ['Botola / porta aperta', 'Hatch / door open'],
-'Porte du réservoir de pellets ouverte': ['Sportello serbatoio pellet aperto', 'Pellet hopper door open'],
+'Porte ouverte (réservoir, foyer ou tiroir à cendres)': ['Porta aperta (serbatoio pellet, porta fuoco o cassetto ceneri)', 'Door open (pellet hopper, fire door or ash drawer)'],
 'Blocage vis sans fin': ['Blocco coclea', 'Auger blocked'],
 'Sonde chambre défectueuse': ['Sonda camera guasta', 'Chamber probe faulty'],
 'Courant maximal dépassé': ['Corrente massima superata', 'Maximum current exceeded'],
