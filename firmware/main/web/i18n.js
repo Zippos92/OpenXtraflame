@@ -220,7 +220,7 @@ const D = {
 'Cause état 7': ['Causa stato 7', 'State 7 cause'],
 'Réservoir vide': ['Serbatoio vuoto', 'Hopper empty'],
 'Température chambre': ['Temperatura camera', 'Chamber temperature'],
-'Température échangeur d\'air': ['Temperatura scambiatore aria', 'Air exchanger temperature'],
+'Température chambre (sonde K)': ['Temperatura camera (sonda K)', 'Chamber temperature (K probe)'],
 'Température carte': ['Temperatura scheda', 'Board temperature'],
 'Position brasero (à confirmer)': ['Posizione braciere (da confermare)', 'Brazier position (to be confirmed)'],
 'fermé': ['chiuso', 'closed'],
